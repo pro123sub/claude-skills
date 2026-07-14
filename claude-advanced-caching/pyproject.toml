@@ -1,0 +1,14 @@
+[project]
+name = "claude-advanced-caching"
+version = "0.1.0"
+description = "A boilerplate repository demonstrating all Claude Prompt Caching techniques at scale."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "anthropic>=0.39.0",
+    "python-dotenv>=1.0.1",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
